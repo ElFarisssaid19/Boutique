@@ -1,0 +1,178 @@
+body { 
+
+    font-family: sans-serif; 
+    margin: 10px; 
+    background-color: darkgray;
+}
+ 
+h1{
+     background-color: white; 
+     font-weight: bold;
+     font-size: 28px;
+     border: 1px solid black;
+     border-radius: 10px;
+     text-align: center; 
+     padding: 5px;
+     margin-bottom: 10px; 
+}
+
+
+main { 
+    display: flex; 
+    gap: 10px; 
+}
+
+.list { 
+    background-color: white;
+    flex: 3; 
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 55px;
+    height: 550px;
+    overflow-y: scroll;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.sella{
+    background-color: darkcyan;
+    position: relative;
+    width: 60px;
+    height: 100px;
+    border: 2px solid greenyellow;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px greenyellow;
+    margin-top: 0px;
+    margin-left: 10px;
+
+}
+
+.btn1{
+    cursor: pointer;
+    border: 1px solid black;
+    width: 24px;
+    position: absolute;
+    top: 14px;
+    right: 2px;
+}
+.btn2{
+    cursor: pointer;
+    border: 1px solid black;
+    width: 24px;
+    position: absolute;
+    top: 29px;
+    right: 2px;
+}
+
+.afficher{
+    margin-left: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-color: white;
+    width: 29px;
+    height: 30px;
+}
+.acheter{
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    
+}
+
+
+
+.side {
+  background-color: white;
+  flex: 1;
+  border: 1px solid #999; 
+  padding: 10px; 
+  height: 550px; 
+
+}
+
+.total {
+
+    background: #cc0000; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; 
+    margin-top: 5px; 
+}
+
+.card { 
+
+    width: 210px; 
+    display: flex; 
+    flex-direction: column; 
+}
+
+.img-box { 
+    position: relative;
+    width: 250px;
+    box-shadow: 0px 0px 10px green; 
+    border: 3px solid #90ee90; 
+    border-radius: 10px; 
+    height: 170px; 
+    position: relative; 
+    display: flex; 
+    justify-content: center; 
+}
+.img {
+   
+    display: block;
+}
+.prix { 
+   
+    position: absolute; 
+    top: 10px; 
+    right: 10px; 
+    background: #cc0000; 
+    color: white; 
+    padding: 5px; 
+    border-radius: 5px;
+    z-index: 9999; 
+}
+
+.acht { 
+    display: flex; 
+    gap: 5px; 
+    margin-top: 10px; 
+}
+
+.name-box { 
+    border: 3px solid #90ee90; 
+    box-shadow: 0px 0px 10px green;
+    border-radius: 8px; 
+    flex: 2; 
+    padding: 5px; 
+    height: 100px; }
+
+        
+.qty-box { 
+    border: 1px solid #999; 
+    border-radius: 8px; 
+    flex: 1; 
+    text-align: center; 
+    background: #eee; 
+    padding: 5px; 
+}
+
+input { 
+    width: 30px; 
+    margin-bottom: 5px;
+}
+
+       
+@media (max-width: 600px) {
+
+.container { 
+    flex-direction: column;
+}
+.list, .side { 
+    height: auto; 
+    overflow: visible; 
+ }
+}
